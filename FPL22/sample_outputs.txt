@@ -1,0 +1,40 @@
+
+Sample 1: Normal Sales
+
+Input:
+4
+January 1000
+February 1500
+March 1200
+April 1500
+
+Output:
+Total Sales: 5200.00
+Highest Sales: February (1500.00)
+
+
+Sample 2: Different Sales Values
+
+Input:
+3
+Monday 500
+Tuesday 800
+Wednesday 600
+
+Output:
+Total Sales: 1900.00
+Highest Sales: Tuesday (800.00)
+
+
+Sample 3: Zero Sales
+
+Input:
+4
+ProductA 0
+ProductB 250
+ProductC 0
+ProductD 100
+
+Output:
+Total Sales: 350.00
+Highest Sales: ProductB (250.00)
