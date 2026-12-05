@@ -1,0 +1,48 @@
+
+Sample 1: Eligible Students
+
+Input:
+5
+Aman 80 90
+Riya 60 75
+Karan 55 80
+Neha 90 85
+Priya 80 75
+
+Output:
+ Name  Marks  Attendance
+ Neha     90          85
+ Aman     80          90
+Priya     80          75
+Riya      60          75
+Total Eligible Students: 4
+
+
+Sample 2: No Eligible Students
+
+Input:
+3
+Aman 50 60
+Riya 55 70
+Karan 40 80
+
+Output:
+No Eligible Students
+
+
+Sample 3: Tied Marks
+
+Input:
+4
+Rohan 80 90
+Aman 80 85
+Neha 90 95
+Priya 80 90
+
+Output:
+ Name  Marks  Attendance
+ Neha     90          95
+ Aman     80          85
+Priya     80          90
+Rohan     80          90
+Total Eligible Students: 4
